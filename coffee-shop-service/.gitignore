@@ -1,0 +1,13 @@
+*.js
+!vitest.config.js
+# static assets for the site (deployed to s3)
+!stateless/public/*.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# deploy outputs (used by the smoke test)
+cdk-outputs.json
